@@ -1,0 +1,12 @@
+import {readFileSync,writeFileSync,mkdirSync,rmSync} from 'node:fs';
+import {fileURLToPath} from 'node:url';
+const root=fileURLToPath(new URL('../',import.meta.url));
+const files={};
+for(const name of ['index.html','app.js','data.js','style.css']) files['/'+name]=readFileSync(root+'public/'+name,'utf8');
+const source=readFileSync(root+'worker/index.js','utf8');
+const seedSource=files['/data.js'].replace('window.PAPERS =','const curatedPapers =');
+rmSync(root+'dist',{recursive:true,force:true});
+mkdirSync(root+'dist/server',{recursive:true});
+mkdirSync(root+'dist/.openai',{recursive:true});
+writeFileSync(root+'dist/server/index.js',`const ASSETS = ${JSON.stringify(files)};\n${seedSource}\n${source}\n`);
+writeFileSync(root+'dist/.openai/hosting.json',readFileSync(root+'.openai/hosting.json'));

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="稀疏与结构化控制、网络化系统和非凸优化的研究论文日报"><title>Control Paper Radar · 控制研究日报</title><link rel="stylesheet" href="./style.css"></head>
+<body>
+<header class="topbar"><div class="topinner"><a class="brand" href="#" id="brand"><span class="brandmark">C<span>·</span>R</span><div><strong>Control Paper Radar</strong><small>控制研究日报</small></div></a><div class="head-actions"><button class="quiet" id="settingsBtn"><span aria-hidden="true">⚙</span> 数据与设置</button><button class="primary" id="syncBtn"><span aria-hidden="true">↻</span> 检索新论文</button></div></div></header>
+<div class="shell">
+<aside class="sidebar">
+<div class="sidebar-title">研究方向</div><div id="topics"></div>
+<div class="side-sep"></div><div class="sidebar-title">我的文献</div>
+<button class="side-link active" data-page="daily"><span>▦</span> 每日导读</button>
+<button class="side-link" data-page="all"><span>▤</span> 全部文献</button>
+<button class="side-link" data-page="saved"><span>☆</span> 我的收藏 <b id="saveCount">0</b></button>
+<div class="side-sep"></div><div class="sidebar-title">关注期刊</div>
+<div class="journals"><a href="https://www.sciencedirect.com/journal/automatica" target="_blank" rel="noopener">Automatica</a><a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=9" target="_blank" rel="noopener">IEEE TAC</a><a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6509490" target="_blank" rel="noopener">IEEE TCNS</a><a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=87" target="_blank" rel="noopener">IEEE TCST</a></div>
+<div class="side-note">专题：反馈架构 · 性能 · 资源约束</div>
+</aside>
+<main>
+<section class="intro"><div class="introtext"><div class="eyebrow"><span class="dot"></span> RESEARCH DIGEST</div><h1 id="heroTitle">每日论文雷达</h1><p>发现与你研究真正相关的论文，读懂问题、方法与可借鉴之处。</p></div><div class="summary"><div><strong id="totalCount">13</strong><small>收录文献</small></div><div><strong id="coreCount">7</strong><small>重点推荐</small></div><div><strong id="topicCount">6</strong><small>研究方向</small></div></div></section>
+<section id="calendarSection" class="calendar"><div class="cal-heading"><div><span class="muted">日报归档</span><h2 id="weekRange"></h2></div><div class="cal-actions"><button id="prevWeek" aria-label="上一周">‹</button><button id="currentWeek">本周</button><button id="nextWeek" aria-label="下一周">›</button><input type="date" id="dateInput" aria-label="选择日报日期"></div></div><div id="days" class="days"></div><div class="cal-foot">日期表示收录日，论文实际发表 / 预印本提交日期单独标注。<div id="cloudSummary" class="source-status" aria-live="polite">正在连接云端文献库…</div></div></section>
+<section class="filter-panel"><div class="searchbox"><span aria-hidden="true">⌕</span><input id="search" placeholder="搜索标题、作者、关键词、arXiv ID 或中文导读…" type="search"><button class="clear-btn" id="clearSearch" aria-label="清空搜索" hidden>×</button></div><div class="filters"><label>来源 <select id="source"><option value="all">全部来源</option><option value="arXiv">arXiv</option><option value="期刊">期刊</option></select></label><label>方法 <select id="method"><option value="all">全部方法</option></select></label><label>排序 <select id="sort"><option value="relevance">推荐优先</option><option value="date">最新发表</option><option value="title">标题 A–Z</option></select></label><button class="quiet" id="resetFilters">重置筛选</button></div></section>
+<div class="results-header"><div><h2 id="listTitle"></h2><p id="listSub"></p></div><button id="exportBtn" class="quiet"><span aria-hidden="true">⇩</span> 导出列表</button></div>
+<div id="notice" role="status" hidden></div><div id="results"></div>
+<footer>Control Paper Radar · 文献元数据以原始来源为准；导读为研究辅助，引用前请核对全文。</footer>
+</main></div>
+<dialog id="settings"><div class="dialog-head"><div><div class="eyebrow">DATA SOURCES</div><h2>数据与设置</h2></div><button id="closeSettings" class="close" aria-label="关闭">×</button></div><div class="setting"><h3>实时检索</h3><p>通过 Crossref 公共接口检索近 30 天的期刊论文，并通过 DataCite 检索近期注册的 arXiv DOI 元数据，依据标题和摘要关键词匹配研究方向。自动发现条目不生成未经核实的中文导读。</p><div class="schedule-info"><strong>后台检索计划</strong> · 每天 08:00（北京时间）<br>关闭网站后仍可由云端任务运行；手动检索也写入同一数据库。</div><p id="lastSync" class="muted"></p><button id="syncModal" class="primary">立即检索</button></div><div class="setting"><h3>arXiv 预印本</h3><p>DataCite 的 DOI 注册可能晚于 arXiv 首次提交。也可在 arXiv 官方站点直接检索主题与最新预印本。</p><div id="arxivLinks" class="link-list"></div></div><div class="setting"><h3>文献数据</h3><p>文献和检索历史保存在网站云端 D1 数据库，多个设备共用同一文献库。旧浏览器里的文献在打开此站后尝试自动同步。收藏与显示偏好仍保存在当前浏览器。可导出 JSON 备份，也可导入同格式文献（不覆盖首期精选）。</p><div class="dialog-actions"><button id="backup" class="secondary">备份 JSON</button><label for="importFile" class="secondary file-label">导入 JSON</label><input id="importFile" type="file" accept=".json,application/json" hidden></div><p id="importStatus" class="muted"></p></div><div class="setting"><h3>关于日报</h3><p>首期精选于 2026-12-16 建立，文献均链接至真实来源。当前版本支持云端文献检索、每日归档与检索状态记录。</p></div></dialog>
+<script src="./data.js"></script><script src="./app.js"></script></body></html>

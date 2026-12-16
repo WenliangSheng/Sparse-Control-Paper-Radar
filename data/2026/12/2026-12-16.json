@@ -1,0 +1,1071 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-16",
+  "count": 54,
+  "papers": [
+    {
+      "title": "EvoDRL: Evolve, Distill, and Reinforce -- From Self-Evolving LLM Portfolios to Compact Students under Sparse Feedback",
+      "authors": "Bian, Junyi; Yang, Chenghao; Wu, Haipang; Wang, Qiang; Sang, Jitao",
+      "published": "2026-12-15",
+      "venue": "arXiv · DataCite 元数据",
+      "id": "2612.24603",
+      "url": "https://arxiv.org/abs/2612.24603",
+      "source": "arXiv",
+      "topics": [
+        "sparse"
+      ],
+      "methods": [
+        "Policy search"
+      ],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：稀疏与结构化控制；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Knapsack-DRL-Based Robust Resource Allocation for Wireless Networked Control Systems under Imperfect CSI",
+      "authors": "Sariisik, Elif Beray; Coleri, Sinem",
+      "published": "2026-12-13",
+      "venue": "arXiv · DataCite 元数据",
+      "id": "2612.20771",
+      "url": "https://arxiv.org/abs/2612.20771",
+      "source": "arXiv",
+      "topics": [
+        "network"
+      ],
+      "methods": [],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：网络化与分布式控制；请结合原文判断适用范围。"
+    },
+    {
+      "title": "A unified framework for the theoretical analysis of output-feedback MPC",
+      "authors": "Schiller, Julian D.; Buschermöhle, Philipp; Müller, Matthias A.",
+      "published": "2026-12-12",
+      "venue": "arXiv · DataCite 元数据",
+      "id": "2612.19720",
+      "url": "https://arxiv.org/abs/2612.19720",
+      "source": "arXiv",
+      "topics": [
+        "gain"
+      ],
+      "methods": [],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：增益约束与稳定性；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Multi-Agent Cautious Model Predictive Control via Distributed Gaussian Processes",
+      "authors": "Gandhi, Meet; Kontoudis, George P.",
+      "published": "2026-12-11",
+      "venue": "arXiv · DataCite 元数据",
+      "id": "2612.19495",
+      "url": "https://arxiv.org/abs/2612.19495",
+      "source": "arXiv",
+      "topics": [
+        "network"
+      ],
+      "methods": [
+        "ADMM"
+      ],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：网络化与分布式控制；请结合原文判断适用范围。"
+    },
+    {
+      "title": "CyPRESS: Efficient and Robust Anomaly Detection for Industrial Control Systems with Structurally Sparse Representations",
+      "authors": "Fung, Clement; Erba, Alessandro; Wressnegger, Christian; Bauer, Lujo",
+      "published": "2026-12-11",
+      "venue": "arXiv · DataCite 元数据",
+      "id": "2612.18867",
+      "url": "https://arxiv.org/abs/2612.18867",
+      "source": "arXiv",
+      "topics": [
+        "sparse"
+      ],
+      "methods": [],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：稀疏与结构化控制；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Hybrid Active-Set Proximal Algorithms for Computing $d$-Stationary Points of Structured Nonsmooth Fractional Programs",
+      "authors": "Ge, Shuyan; Jiang, Rujun; Wu, Zhongming",
+      "published": "2026-12-10",
+      "venue": "arXiv · DataCite 元数据",
+      "id": "2612.16364",
+      "url": "https://arxiv.org/abs/2612.16364",
+      "source": "arXiv",
+      "topics": [
+        "optimization"
+      ],
+      "methods": [
+        "Proximal",
+        "Inertial"
+      ],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：非凸与近端优化；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Distributed Proximal Parameterized Optimization with Applications to Safe Distributed Control",
+      "authors": "Yong, Sze Zheng; Pati, Tarun",
+      "published": "2026-12-09",
+      "venue": "arXiv · DataCite 元数据",
+      "id": "2612.15790",
+      "url": "https://arxiv.org/abs/2612.15790",
+      "source": "arXiv",
+      "topics": [
+        "network"
+      ],
+      "methods": [
+        "Proximal"
+      ],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：网络化与分布式控制；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Distributed Hybrid Feedback for Global Nash Equilibrium Seeking in Attitude Games on $\\mathrm{SO}(3)$",
+      "authors": "Tayebi, Abdelhamid; Li, Yiliang; Wang, Miaomiao; Feng, June",
+      "published": "2026-12-09",
+      "venue": "arXiv · DataCite 元数据",
+      "id": "2612.15444",
+      "url": "https://arxiv.org/abs/2612.15444",
+      "source": "arXiv",
+      "topics": [
+        "gain"
+      ],
+      "methods": [],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：增益约束与稳定性；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Output Feedback RISE Controllers With Exponential Tracking",
+      "authors": "Patil, Omkar Sudhir",
+      "published": "2026-12-09",
+      "venue": "arXiv · DataCite 元数据",
+      "id": "2612.14362",
+      "url": "https://arxiv.org/abs/2612.14362",
+      "source": "arXiv",
+      "topics": [
+        "budget"
+      ],
+      "methods": [],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：输出反馈与测量预算；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Distributed Control Barrier Functions with Feasibility-Preserving Adaptive Allocation",
+      "authors": "Li, Ming; De Carli, Nicola; Dimarogonas, Dimos V.",
+      "published": "2026-12-08",
+      "venue": "arXiv · DataCite 元数据",
+      "id": "2612.13203",
+      "url": "https://arxiv.org/abs/2612.13203",
+      "source": "arXiv",
+      "topics": [
+        "network"
+      ],
+      "methods": [],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：网络化与分布式控制；请结合原文判断适用范围。"
+    },
+    {
+      "title": "From Supervision Scarcity to Scalable Practice: Structured LLM Feedback for Resistance-Aware Counselor Training",
+      "authors": "Li, Anqi; Xie, Yuan; Lan, Zhenzhong",
+      "published": "2026-12-08",
+      "venue": "arXiv · DataCite 元数据",
+      "id": "2612.13159",
+      "url": "https://arxiv.org/abs/2612.13159",
+      "source": "arXiv",
+      "topics": [
+        "sparse"
+      ],
+      "methods": [],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：稀疏与结构化控制；请结合原文判断适用范围。"
+    },
+    {
+      "title": "An adaptive inertial proximal ADMM for nonconvex composite optimization",
+      "authors": "Jiachen Jin, Kangkang Deng, Hongxia Wang",
+      "published": "2026-12-08",
+      "venue": "预印本",
+      "id": "2612.12654",
+      "url": "https://arxiv.org/abs/2612.12654",
+      "source": "arXiv",
+      "topics": [
+        "optimization"
+      ],
+      "methods": [
+        "ADMM",
+        "Inertial",
+        "Proximal"
+      ],
+      "kind": "curated",
+      "level": "core",
+      "added": "2026-12-16",
+      "guide": "针对非凸复合优化，提出同时在原始与对偶变量引入惯性外推的自适应近端 ADMM，并通过投影及折扣式乘子更新控制对偶迭代差。文中给出达到 ε-驻点的复杂度分析。",
+      "why": "涉及研究方向：非凸与近端优化；请结合原文判断适用范围。"
+    },
+    {
+      "title": "SParseToBody: Automated Loco-Manipulation Generation via Agentic Sparse Whole-Body Control",
+      "authors": "Xu, Chongyang; Ye, Zipeng; Xie, Yuchen; Feng, Ziliang",
+      "published": "2026-12-06",
+      "venue": "arXiv · DataCite 元数据",
+      "id": "2612.09664",
+      "url": "https://arxiv.org/abs/2612.09664",
+      "source": "arXiv",
+      "topics": [
+        "sparse"
+      ],
+      "methods": [],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：稀疏与结构化控制；请结合原文判断适用范围。"
+    },
+    {
+      "title": "High-Gain Observer-Based Output-Feedback Control for Trajectory Tracking: Application to Civil Aircraft Landing",
+      "authors": "Ghosh, Nabarun; Maity, Arnab",
+      "published": "2026-12-05",
+      "venue": "arXiv · DataCite 元数据",
+      "id": "2612.08783",
+      "url": "https://arxiv.org/abs/2612.08783",
+      "source": "arXiv",
+      "topics": [
+        "budget"
+      ],
+      "methods": [
+        "Inertial"
+      ],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：输出反馈与测量预算；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Online Penalty Parameter Adaptation for ADMM: From Convex Theory to Nonconvex AI Workloads",
+      "authors": "Xiao, Selina Y.; Razaviyayn, Meisam",
+      "published": "2026-12-04",
+      "venue": "arXiv · DataCite 元数据",
+      "id": "2612.08436",
+      "url": "https://arxiv.org/abs/2612.08436",
+      "source": "arXiv",
+      "topics": [
+        "optimization"
+      ],
+      "methods": [
+        "ADMM"
+      ],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：非凸与近端优化；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Be Precise: Enriching Pretrained Generators with Structured Attribute Control",
+      "authors": "Phung, Hao; Liu, Fengbei; Richter, Ilan; Estrin, Deborah; Sabuncu, Mert R.; Averbuch-Elor, Hadar",
+      "published": "2026-12-04",
+      "venue": "arXiv · DataCite 元数据",
+      "id": "2612.08204",
+      "url": "https://arxiv.org/abs/2612.08204",
+      "source": "arXiv",
+      "topics": [
+        "sparse"
+      ],
+      "methods": [],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：稀疏与结构化控制；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Structured light reverses optical activity through control of dichroic scattering",
+      "authors": "Lalaguna, Paula L.; Hashiyada, Shun; Forbes, Kayn A.; Westerberg, Niclas; Götte, Jörg B.; Barnett, Stephen M.; Tanaka, Yoshito Y.; Kadodwala, Malcolm",
+      "published": "2026-12-03",
+      "venue": "arXiv · DataCite 元数据",
+      "id": "2612.05694",
+      "url": "https://arxiv.org/abs/2612.05694",
+      "source": "arXiv",
+      "topics": [
+        "sparse"
+      ],
+      "methods": [],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：稀疏与结构化控制；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Data-driven nonlinear model predictive control of a cylinder wake via manifold learning and sparse identification",
+      "authors": "Nakamura, Keita; Saeki, Ryuto; Takarabe, Itsuki; Ohtsuka, Toshiyuki; Fukagata, Koji",
+      "published": "2026-12-02",
+      "venue": "arXiv · DataCite 元数据",
+      "id": "2612.02953",
+      "url": "https://arxiv.org/abs/2612.02953",
+      "source": "arXiv",
+      "topics": [
+        "sparse"
+      ],
+      "methods": [
+        "LQR"
+      ],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：稀疏与结构化控制；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Privileged latent representations for sparse-sensing control in high-dimensional physical systems",
+      "authors": "Zhang, Junjie; Page, Jacob; Rigas, Georgios",
+      "published": "2026-12-01",
+      "venue": "arXiv · DataCite 元数据",
+      "id": "2612.02247",
+      "url": "https://arxiv.org/abs/2612.02247",
+      "source": "arXiv",
+      "topics": [
+        "sparse"
+      ],
+      "methods": [],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：稀疏与结构化控制；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Control Trajectory Learning for World Action Models via Hierarchical Action-Structured Predictive Alignment",
+      "authors": "Yan, Yuxuan; Lu, Na; Wu, Zexing; Li, Zhuohao; Yan, Ruofan; Zhao, Zhilin",
+      "published": "2026-12-01",
+      "venue": "arXiv · DataCite 元数据",
+      "id": "2612.01879",
+      "url": "https://arxiv.org/abs/2612.01879",
+      "source": "arXiv",
+      "topics": [
+        "sparse"
+      ],
+      "methods": [],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：稀疏与结构化控制；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Disturbance Attenuation in Output-Feedback Binary Model Reference Adaptive Control of Arbitrary Relative Degree",
+      "authors": "Rodrigues, Victor Hugo Pereira; Oliveira, Tiago Roux",
+      "published": "2026-12-01",
+      "venue": "arXiv · DataCite 元数据",
+      "id": "2612.00630",
+      "url": "https://arxiv.org/abs/2612.00630",
+      "source": "arXiv",
+      "topics": [
+        "gain",
+        "budget"
+      ],
+      "methods": [],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：增益约束与稳定性、输出反馈与测量预算；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Insect-inspired Distributed Reinforcement Learning for Active Flow Control",
+      "authors": "Natarajan, Kirubaharan; Staples, Anne E.",
+      "published": "2026-11-29",
+      "venue": "arXiv · DataCite 元数据",
+      "id": "2611.40075",
+      "url": "https://arxiv.org/abs/2611.40075",
+      "source": "arXiv",
+      "topics": [
+        "sparse"
+      ],
+      "methods": [],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：稀疏与结构化控制；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Bregman Proximal Dogleg Opportunistic Majorization with Extrapolation and Structured Hybrid Barzilai--Borwein Steplengths for Nonconvex Sparse Quadratic Optimization",
+      "authors": "Zhao, Feifei; Wang, Qingsong; Yuan, Jibiao; Peng, Zheng",
+      "published": "2026-11-29",
+      "venue": "arXiv · DataCite 元数据",
+      "id": "2611.39724",
+      "url": "https://arxiv.org/abs/2611.39724",
+      "source": "arXiv",
+      "topics": [
+        "optimization"
+      ],
+      "methods": [
+        "Proximal"
+      ],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：非凸与近端优化；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Structured Residual Dynamics Augmented Predictive Control for Indirect Drone-Ball Manipulation",
+      "authors": "Liu, Mingjiang; Zhang, Xiaozhen; Smith, Stephen L.; Huang, Hailong",
+      "published": "2026-11-28",
+      "venue": "arXiv · DataCite 元数据",
+      "id": "2611.38863",
+      "url": "https://arxiv.org/abs/2611.38863",
+      "source": "arXiv",
+      "topics": [
+        "sparse"
+      ],
+      "methods": [],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：稀疏与结构化控制；请结合原文判断适用范围。"
+    },
+    {
+      "title": "When Visual Critique Helps and Hurts: Structured Feedback for Scientific Plot Generation",
+      "authors": "Yang, Zhiyu",
+      "published": "2026-11-28",
+      "venue": "arXiv · DataCite 元数据",
+      "id": "2611.38442",
+      "url": "https://arxiv.org/abs/2611.38442",
+      "source": "arXiv",
+      "topics": [
+        "sparse"
+      ],
+      "methods": [],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：稀疏与结构化控制；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Safety-Critical Output-Feedback Control of Mobile Robots with Finite-Range, Set-Valued Obstacle Measurements",
+      "authors": "Wu, Si; Liu, Tengfei; Ding, Jinliang; Li, Yuzhe; Chai, Tianyou; Jiang, Zhong-Ping",
+      "published": "2026-11-27",
+      "venue": "arXiv · DataCite 元数据",
+      "id": "2611.36836",
+      "url": "https://arxiv.org/abs/2611.36836",
+      "source": "arXiv",
+      "topics": [
+        "gain"
+      ],
+      "methods": [],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：增益约束与稳定性；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Parallelizable Interior-Point ADMM for Block-Structured Nonconvex Programs",
+      "authors": "Pan, Zherong",
+      "published": "2026-11-16",
+      "venue": "arXiv · DataCite 元数据",
+      "id": "2611.20483",
+      "url": "https://arxiv.org/abs/2611.20483",
+      "source": "arXiv",
+      "topics": [
+        "optimization"
+      ],
+      "methods": [
+        "ADMM",
+        "Proximal"
+      ],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：非凸与近端优化；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Distributed Output-Feedback Control for Linear Multichannel Systems",
+      "authors": "Zhao, Ruixuan; Yang, Guitao; Chen, Boli; Parisini, Thomas",
+      "published": "2026-11-13",
+      "venue": "arXiv · DataCite 元数据",
+      "id": "2611.18085",
+      "url": "https://arxiv.org/abs/2611.18085",
+      "source": "arXiv",
+      "topics": [
+        "gain"
+      ],
+      "methods": [
+        "LMI"
+      ],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：增益约束与稳定性；请结合原文判断适用范围。"
+    },
+    {
+      "title": "High-probability convergence of adaptive, proximal, and clipped Adam-type methods for nonconvex stochastic optimization",
+      "authors": "Zhu, Xiaopeng; Huang, Zhongyi",
+      "published": "2026-11-13",
+      "venue": "arXiv · DataCite 元数据",
+      "id": "2611.17736",
+      "url": "https://arxiv.org/abs/2611.17736",
+      "source": "arXiv",
+      "topics": [
+        "optimization"
+      ],
+      "methods": [
+        "Proximal"
+      ],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：非凸与近端优化；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Proximal Adam algorithm for nonsmooth composite optimization and linear convergence under proximal PL geometry",
+      "authors": "Zhu, Xiaopeng; Huang, Zhongyi",
+      "published": "2026-11-13",
+      "venue": "arXiv · DataCite 元数据",
+      "id": "2611.17727",
+      "url": "https://arxiv.org/abs/2611.17727",
+      "source": "arXiv",
+      "topics": [
+        "optimization"
+      ],
+      "methods": [
+        "Proximal"
+      ],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：非凸与近端优化；请结合原文判断适用范围。"
+    },
+    {
+      "title": "A Parallel Adaptive Proximal ADMM for Linearly Constrained Separable Composite Optimization Problems",
+      "authors": "Leandro F. Maia, Renato D. C. Monteiro, Gilson N. Silva",
+      "published": "2026-10-31",
+      "venue": "预印本",
+      "id": "2611.00570",
+      "url": "https://arxiv.org/abs/2611.00570",
+      "source": "arXiv",
+      "topics": [
+        "optimization"
+      ],
+      "methods": [
+        "ADMM",
+        "Parallel",
+        "Proximal"
+      ],
+      "kind": "curated",
+      "level": "related",
+      "added": "2026-12-16",
+      "guide": "使用 Jacobi 型并行分块近端更新求解线性约束复合优化，容许子问题非精确求解，并通过自适应测试更新对偶变量和罚参数。",
+      "why": "涉及研究方向：非凸与近端优化；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Sparsity in control problems: Recent trends and open challenges",
+      "authors": "Luca Ballotta, Geethu Joseph, Waseem Abbas, Sophie M. Fosson, et al.",
+      "published": "2026-10-07",
+      "venue": "综述 / 预印本",
+      "id": "2610.09787",
+      "url": "https://arxiv.org/abs/2610.09787",
+      "source": "arXiv",
+      "topics": [
+        "sparse",
+        "network",
+        "budget"
+      ],
+      "methods": [
+        "Survey"
+      ],
+      "kind": "curated",
+      "level": "core",
+      "added": "2026-12-16",
+      "guide": "这篇综述从有限传感、执行与控制资源出发，统一讨论控制问题中的稀疏性，包括执行器调度、最小能量可控性、最大无动作控制和在线凸优化。文章尤其强调现有研究的分散性，以及理论条件如何转化为有效算法。",
+      "why": "涉及研究方向：稀疏与结构化控制、网络化与分布式控制、输出反馈与测量预算；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Sparse State Feedback Control for Industrial Applications",
+      "authors": "Alba Gurpegui Ramón, Frida Norlund, Kristian Soltesz, Anders Rantzer",
+      "published": "2026-07-03",
+      "venue": "应用 / 预印本",
+      "id": "2607.03159",
+      "url": "https://arxiv.org/abs/2607.03159",
+      "source": "arXiv",
+      "topics": [
+        "sparse",
+        "gain",
+        "network"
+      ],
+      "methods": [
+        "Coordinate search"
+      ],
+      "kind": "curated",
+      "level": "core",
+      "added": "2026-12-16",
+      "guide": "针对工业浮选过程的液位控制，在预设稀疏结构内优化反馈增益。方法采用保持闭环稳定的坐标搜索，能够处理非零增益的范围限制，并以 IAE 指标考虑负荷扰动。",
+      "why": "涉及研究方向：稀疏与结构化控制、增益约束与稳定性、网络化与分布式控制；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Sparse Feedback Implementation for Sender-Receiver Transportation Linear-Quadratic Control",
+      "authors": "Anders Hansson, Johan Löfberg（后续版本）",
+      "published": "2026-06-22",
+      "venue": "预印本",
+      "id": "2606.23250",
+      "url": "https://arxiv.org/abs/2606.23250",
+      "source": "arXiv",
+      "topics": [
+        "sparse",
+        "network"
+      ],
+      "methods": [
+        "Factorization",
+        "LQR"
+      ],
+      "kind": "curated",
+      "level": "related",
+      "added": "2026-12-16",
+      "guide": "利用运输网络结构，将通常稠密的最优反馈增益通过稀疏矩阵因子表示，降低直接乘法的计算成本，并支持分布式实现。",
+      "why": "涉及研究方向：稀疏与结构化控制、网络化与分布式控制；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Just Few States are Enough: Randomized Sparse Feedback for Stability of Dynamical Systems",
+      "authors": "Zaid Hadach, Hajar El Hammouti, El Houcine Bergou, Adnane Saoud",
+      "published": "2025-11-17",
+      "venue": "预印本",
+      "id": "2511.13870",
+      "url": "https://arxiv.org/abs/2511.13870",
+      "source": "arXiv",
+      "topics": [
+        "budget",
+        "network",
+        "resilience"
+      ],
+      "methods": [
+        "LMI",
+        "Randomized"
+      ],
+      "kind": "curated",
+      "level": "related",
+      "added": "2026-12-16",
+      "guide": "考虑反馈控制器每一步只能随机测量部分状态的问题，联合设计反馈矩阵和测量概率，在均方稳定要求下减少期望测量坐标数量。",
+      "why": "涉及研究方向：输出反馈与测量预算、网络化与分布式控制、鲁棒性与链路失效；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Nonconvex Optimization Framework for Group-Sparse Feedback Linear-Quadratic Optimal Control. II: Non-Penalty Approach",
+      "authors": "Lechen Feng, Xun Li, Yuan-Hua Ni",
+      "published": "2025-07-26",
+      "venue": "预印本",
+      "id": "2507.19895",
+      "url": "https://arxiv.org/abs/2507.19895",
+      "source": "arXiv",
+      "topics": [
+        "sparse",
+        "network",
+        "optimization"
+      ],
+      "methods": [
+        "ADMM",
+        "DC",
+        "L₀"
+      ],
+      "kind": "curated",
+      "level": "core",
+      "added": "2026-12-16",
+      "guide": "作为罚函数篇的后续工作，直接求解含约束的组稀疏 LQ 设计问题，讨论 ADMM 在一定条件下的聚点性质，以及次梯度与 DC 松弛的替代途径。",
+      "why": "涉及研究方向：稀疏与结构化控制、网络化与分布式控制、非凸与近端优化；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Nonconvex Optimization Framework for Group-Sparse Feedback Linear-Quadratic Optimal Control. I: Penalty Approach",
+      "authors": "Lechen Feng, Xun Li, Yuan-Hua Ni",
+      "published": "2025-07-24",
+      "venue": "预印本",
+      "id": "2507.18114",
+      "url": "https://arxiv.org/abs/2507.18114",
+      "source": "arXiv",
+      "topics": [
+        "sparse",
+        "network",
+        "optimization"
+      ],
+      "methods": [
+        "PALM",
+        "L₀"
+      ],
+      "kind": "curated",
+      "level": "core",
+      "added": "2026-12-16",
+      "guide": "把固定通信拓扑的分布式 LQ 与组稀疏反馈 LQ 统一为非凸有限维优化问题，直接采用组 ℓ₀ 正则化。罚函数框架下设计 PALM 算法，并在相应假设下分析临界点收敛。",
+      "why": "涉及研究方向：稀疏与结构化控制、网络化与分布式控制、非凸与近端优化；请结合原文判断适用范围。"
+    },
+    {
+      "title": "An Adaptive Proximal ADMM for Nonconvex Linearly-Constrained Composite Programs",
+      "authors": "Leandro Farias Maia, David H. Gutman, Renato D. C. Monteiro, Gilson N. Silva",
+      "published": "2024-07-13",
+      "venue": "Mathematical Programming · 2026",
+      "id": "2407.09927",
+      "url": "https://arxiv.org/abs/2407.09927",
+      "source": "期刊",
+      "topics": [
+        "optimization"
+      ],
+      "methods": [
+        "ADMM",
+        "Proximal"
+      ],
+      "kind": "curated",
+      "level": "related",
+      "added": "2026-12-16",
+      "guide": "研究线性约束下光滑弱凸项与块可分凸非光滑项的复合问题。方法允许近端子问题不精确求解，并对乘子与罚参数进行自适应更新。",
+      "why": "涉及研究方向：非凸与近端优化；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Design of Optimal Sparse Feedback Gains via the Alternating Direction Method of Multipliers",
+      "authors": "Fu Lin, Makan Fardad, Mihailo R. Jovanović",
+      "published": "2013-09",
+      "venue": "IEEE TAC · 2013",
+      "id": "1111.6188",
+      "url": "https://arxiv.org/abs/1111.6188",
+      "source": "期刊",
+      "topics": [
+        "sparse",
+        "network",
+        "optimization"
+      ],
+      "methods": [
+        "ADMM",
+        "H₂",
+        "L₁"
+      ],
+      "kind": "curated",
+      "level": "related",
+      "added": "2026-12-16",
+      "guide": "经典两阶段稀疏 H₂ 反馈设计：首先通过稀疏促进惩罚和 ADMM 识别通信结构，其次在确定的支撑上精化反馈增益。",
+      "why": "涉及研究方向：稀疏与结构化控制、网络化与分布式控制、非凸与近端优化；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Secure and Resilient Networked Control of a Robotic Manipulator Under Denial-of-Service Attacks: An Authenticated-Encryption and Model-Based Resilient Compensation Framework",
+      "authors": "Shahad A. Mnati, Fatima M. Jasim",
+      "published": "2026-12-04",
+      "venue": "Iraqi Journal for Computer Science and Mathematics",
+      "id": "10.52866/2788-7421.1430",
+      "url": "https://doi.org/10.52866/2788-7421.1430",
+      "source": "期刊",
+      "topics": [
+        "network"
+      ],
+      "methods": [],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：网络化与分布式控制；请结合原文判断适用范围。"
+    },
+    {
+      "title": "The exactness boundary law in sparse stochastic control with control-dependent diffusion",
+      "authors": "Yong Wang, Qiurui Liu, Lingyue Li, Xiao Ma, Zhu Luo",
+      "published": "2026-12-14",
+      "venue": "Mathematical Control and Related Fields",
+      "id": "10.3934/mcrf.2026040",
+      "url": "https://doi.org/10.3934/mcrf.2026040",
+      "source": "期刊",
+      "topics": [
+        "sparse"
+      ],
+      "methods": [],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：稀疏与结构化控制；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Decentralized Output Feedback Control for Interconnected Nonlinear Systems Under Network Constraints via a Dynamic Gain Design Approach",
+      "authors": "Jiongzhi Qiu, Kuo Li, Yiming Fang, Changchun Hua",
+      "published": "2026-12",
+      "venue": "IEEE Transactions on Cybernetics",
+      "id": "10.1109/tcyb.2026.3721198",
+      "url": "https://doi.org/10.1109/tcyb.2026.3721198",
+      "source": "期刊",
+      "topics": [
+        "budget"
+      ],
+      "methods": [],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：输出反馈与测量预算；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Sparse Data-Driven LQR via Augmented Lagrangian-Based Policy Search",
+      "authors": "Lorenzo Sforni, Ivano Notarnicola, Giuseppe Notarstefano",
+      "published": "2025-10-10",
+      "venue": "IEEE TCNS · 2026 卷",
+      "id": "10.1109/tcns.2025.3620245",
+      "url": "https://doi.org/10.1109/tcns.2025.3620245",
+      "source": "期刊",
+      "topics": [
+        "sparse",
+        "optimization",
+        "network"
+      ],
+      "methods": [
+        "ALM",
+        "Policy search",
+        "LQR"
+      ],
+      "kind": "curated",
+      "level": "related",
+      "added": "2026-12-16",
+      "guide": "在系统动力学部分未知时，从系统轨迹学习满足预设稀疏零模式的 LQR 控制策略，将策略迭代与增广拉格朗日方法结合，并用 LMI 正则处理噪声数据。",
+      "why": "涉及研究方向：稀疏与结构化控制、非凸与近端优化、网络化与分布式控制；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Resilient Control for Networked Switched Systems With/Without ACK: An Active Quantized Framework",
+      "authors": "Rui Zhao, Zhiqiang Zuo, Yijing Wang, Wentao Zhang, Yang Shi",
+      "published": "2026-12",
+      "venue": "IEEE Transactions on Automatic Control",
+      "id": "10.1109/tac.2026.3709214",
+      "url": "https://doi.org/10.1109/tac.2026.3709214",
+      "source": "期刊",
+      "topics": [
+        "resilience"
+      ],
+      "methods": [],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：鲁棒性与链路失效；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Local Imperfect Feedback Control in Nonequilibrium Biophysical Systems Enabled by Response Constraints",
+      "authors": "Carlos Floyd, Aaron R. Dinner, Suriyanarayanan Vaikuntanathan",
+      "published": "2026-11-25",
+      "venue": "Physical Review X",
+      "id": "10.1103/ydgr-vs2w",
+      "url": "https://doi.org/10.1103/ydgr-vs2w",
+      "source": "期刊",
+      "topics": [
+        "resilience"
+      ],
+      "methods": [],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：鲁棒性与链路失效；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Stability analysis of networked control systems using three-layer delay modelling",
+      "authors": "Guduru Jahnavi Chowdary, S. M.A.K. Azad, S. Priyanka",
+      "published": "2026-11-21",
+      "venue": "Scientific Reports",
+      "id": "10.1038/s41598-026-80538-6",
+      "url": "https://doi.org/10.1038/s41598-026-80538-6",
+      "source": "期刊",
+      "topics": [
+        "network"
+      ],
+      "methods": [],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：网络化与分布式控制；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Resilient control barrier functions for nonlinear systems under adversarial sensor attacks: A differential safety game approach",
+      "authors": "R. Vrabel",
+      "published": "2026-12",
+      "venue": "IFAC Journal of Systems and Control",
+      "id": "10.1016/j.ifacsc.2026.100446",
+      "url": "https://doi.org/10.1016/j.ifacsc.2026.100446",
+      "source": "期刊",
+      "topics": [
+        "resilience"
+      ],
+      "methods": [],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：鲁棒性与链路失效；请结合原文判断适用范围。"
+    },
+    {
+      "title": "A bottom-up approach for searching for sparse controllers with a budget",
+      "authors": "Vasanth Reddy, Suat Gumussoy, Almuatazbellah Boker, Hoda Eldardiry",
+      "published": "2025-06",
+      "venue": "IFAC Journal of Systems and Control",
+      "id": "10.1016/j.ifacsc.2025.100308",
+      "url": "https://doi.org/10.1016/j.ifacsc.2025.100308",
+      "source": "期刊",
+      "topics": [
+        "sparse",
+        "budget",
+        "optimization"
+      ],
+      "methods": [
+        "H₂",
+        "Gradient",
+        "Greedy"
+      ],
+      "kind": "curated",
+      "level": "core",
+      "added": "2026-12-16",
+      "guide": "在已有稀疏控制器基础上，通过梯度预测逐步添加反馈通道，在预设预算范围内优化闭环 H₂ 性能。相比从集中控制器逐条删除链路的策略，该方法采取自底向上的搜索思路。",
+      "why": "涉及研究方向：稀疏与结构化控制、输出反馈与测量预算、非凸与近端优化；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Safe and Fault-Resilient Control for Complex Systems",
+      "authors": "Mayank S. Jha, Mohammed Chadli, Vasso Reppa",
+      "published": "2026-12",
+      "venue": "European Journal of Control",
+      "id": "10.1016/j.ejcon.2026.101719",
+      "url": "https://doi.org/10.1016/j.ejcon.2026.101719",
+      "source": "期刊",
+      "topics": [
+        "resilience"
+      ],
+      "methods": [],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：鲁棒性与链路失效；请结合原文判断适用范围。"
+    },
+    {
+      "title": "H₂/H∞ state and output feedback control with sparse actuation",
+      "authors": "Vedang M. Deshpande, Raktim Bhattacharya",
+      "published": "2026-01",
+      "venue": "Automatica · Vol. 183",
+      "id": "10.1016/j.automatica.2025.112581",
+      "url": "https://doi.org/10.1016/j.automatica.2025.112581",
+      "source": "期刊",
+      "topics": [
+        "sparse",
+        "budget",
+        "gain"
+      ],
+      "methods": [
+        "L₁",
+        "LMI",
+        "H₂",
+        "H∞"
+      ],
+      "kind": "curated",
+      "level": "core",
+      "added": "2026-12-16",
+      "guide": "提出具有稀疏执行通道的状态与输出反馈设计，将各执行通道的扰动到控制信号 H₂ 范数作为稀疏促进对象，同时对闭环输出采用指定的 H₂ 或 H∞ 性能约束，形成凸优化问题。",
+      "why": "涉及研究方向：稀疏与结构化控制、输出反馈与测量预算、增益约束与稳定性；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Learning-augmented adaptive delay compensation with certified stability margin for networked control systems under asymmetric time-varying delays",
+      "authors": "Cac Trong Nguyen, Duc Hoang Chu",
+      "published": "2026-12-06",
+      "venue": "International Journal of Dynamics and Control",
+      "id": "10.1007/s40435-026-02429-y",
+      "url": "https://doi.org/10.1007/s40435-026-02429-y",
+      "source": "期刊",
+      "topics": [
+        "network"
+      ],
+      "methods": [],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：网络化与分布式控制；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Model‐Based Tracking Control for Linear Stochastic Networked Control Systems With Large Transmission Delays",
+      "authors": "Wangjiang Li, Hao Yu",
+      "published": "2026-12-09",
+      "venue": "International Journal of Robust and Nonlinear Control",
+      "id": "10.1002/rnc.70895",
+      "url": "https://doi.org/10.1002/rnc.70895",
+      "source": "期刊",
+      "topics": [
+        "network"
+      ],
+      "methods": [],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：网络化与分布式控制；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Fault Estimation and Sliding Mode Fault‐Tolerant Control of Time‐Delay Networked Control Systems Based on Data‐Driven Methods",
+      "authors": "Yu Liu, Chao Sun, Shengjuan Huang, Suhuan Yi",
+      "published": "2026-11-27",
+      "venue": "International Journal of Robust and Nonlinear Control",
+      "id": "10.1002/rnc.70878",
+      "url": "https://doi.org/10.1002/rnc.70878",
+      "source": "期刊",
+      "topics": [
+        "network",
+        "resilience"
+      ],
+      "methods": [],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：网络化与分布式控制、鲁棒性与链路失效；请结合原文判断适用范围。"
+    },
+    {
+      "title": "Intelligent Secure Event‐triggered Control for Networked Systems Subject to DoS Attacks",
+      "authors": "Hong‐Tao Sun, Ruixuan Zhang, Sixian Hui, Chen Peng, Cheng Tan",
+      "published": "2026-12-06",
+      "venue": "Asian Journal of Control",
+      "id": "10.1002/asjc.70328",
+      "url": "https://doi.org/10.1002/asjc.70328",
+      "source": "期刊",
+      "topics": [
+        "network"
+      ],
+      "methods": [],
+      "kind": "auto",
+      "level": "discovered",
+      "added": "2026-12-16",
+      "guide": "基于公开标题或摘要进行关键词匹配，尚未精读。",
+      "why": "涉及研究方向：网络化与分布式控制；请结合原文判断适用范围。"
+    }
+  ]
+}
