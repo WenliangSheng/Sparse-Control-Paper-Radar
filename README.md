@@ -4,6 +4,10 @@ Daily research digest for sparse control and optimization.
 
 面向稀疏与结构化控制、网络化系统、输出反馈与测量预算、增益约束与非凸优化的公开论文归档。
 
+## 公开网页版
+
+根目录的 `index.html`、`app.js`、`style.css` 和 `data.js` 构成 GitHub Pages 网页。启用 Pages（Deploy from a branch，main，/(root)）后，可从项目主页访问。网页直接读取 `data/papers.json`；每日公开归档同步后页面可加载最新文献。公开版仅提供文献浏览、筛选、收藏和导出，不具备私人版的后台检索权限。
+
 ## 数据
 
 - [完整公开文献索引](data/papers.json)：去重后的公开元数据与通用导读。
