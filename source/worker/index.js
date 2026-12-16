@@ -32,6 +32,73 @@ const jobs=queries.map(q=>async()=>{const u=new URL("https://api.crossref.org/wo
 for(let i=0;i<jobs.length;i+=3){const results=await Promise.allSettled(jobs.slice(i,i+3).map(f=>f()));for(const r of results){if(r.status==="fulfilled"){if(r.value.source==="journal")journal++;else arxiv++;added+=await insert(db,r.value.papers.filter(p=>!curatedIds.has(p.id.toLowerCase())))}else detail.push(String(r.reason?.message||"Source failed").slice(0,180))}}
 const status=journal+arxiv===jobs.length?"success":journal+arxiv>0?"partial":"failed";await db.prepare("UPDATE refresh_runs SET completed_at=?,status=?,added=?,journal_ok=?,arxiv_ok=?,detail=? WHERE id=?").bind(new Date().toISOString(),status,added,journal,arxiv,detail.join("; "),runId).run();return {...await getStatus(db),added,journal_ok:journal,arxiv_ok:arxiv,status,run_id:runId}}
 catch(e){await db.prepare("UPDATE refresh_runs SET completed_at=?,status=?,added=?,journal_ok=?,arxiv_ok=?,detail=? WHERE id=?").bind(new Date().toISOString(),"failed",added,journal,arxiv,String(e.message||e).slice(0,500),runId).run();return {...await getStatus(db),added,journal_ok:journal,arxiv_ok:arxiv,status:"failed",run_id:runId}}}
+// Historical initialization is separate from the 30-day daily refresh.
+// A request covers at most 92 days. Results are screened for research relevance;
+// the collection date is still today, never the paper's publication date.
+const historicalQueries=[
+ ["journal","sparse structured feedback optimal control"],
+ ["journal","elementwise feedback gain constraints control"],
+ ["journal","static output feedback sensor selection actuator selection"],
+ ["journal","networked distributed decentralized optimal control"],
+ ["journal","resilient networked control link failure"],
+ ["journal","nonconvex proximal gradient ADMM optimization"],
+ ["arxiv",'(("sparse feedback" OR "sparse control" OR "structured control" OR "structured feedback" OR "sparse LQR" OR "gain constraints" OR "output feedback") AND (control OR feedback OR LQR))'],
+ ["arxiv",'(("networked control" OR "distributed control" OR "decentralized control" OR "fault tolerant control" OR "resilient control" OR "sensor selection" OR "actuator selection") AND (control OR controller OR feedback))'],
+ ["arxiv",'((nonconvex OR nonsmooth OR "weakly convex") AND (proximal OR ADMM OR PALM OR "splitting algorithm"))']
+];
+function historicalMatch(p,from,until){
+ const published=String(p.published||"");
+ if(!/^\d{4}(-\d{2})?(-\d{2})?$/.test(published))return false;
+ // Partial publication dates overlap instead of incorrectly excluding a month/year.
+ const lo=published.length===4?published+"-01-01":published.length===7?published+"-01":published;
+ const hi=published.length===4?published+"-12-31":published.length===7?published+"-31":published;
+ if(hi<from||lo>until)return false;
+ const t=p.title.toLowerCase(),a=(p.abstract||"").toLowerCase();
+ if(/\b(llm|large language model|image generation|visual critique|counselor|structured light|text generation|instruction tuning)\b/.test(t))return false;
+ const ctl=/\b(control|controller|feedback|lqr|stabili[sz]\w*|regulator|stabilization)\b/;
+ const s=/\b(sparse|sparsity|structured|structure.constraint|structure.constrained|sparsification)\b/;
+ const opt=/\b(proximal|admm|palm|alternating direction|splitting|prox-linear)\b/;
+ const nc=/\b(nonconvex|non.convex|nonsmooth|non.smooth|weakly convex)\b/;
+ const exact=/(gain (?:bound|constraint|constrained|limit)|elementwise|static output.feedback|sensor selection|actuator selection|measurement budget|sensing budget|networked control|distributed control|decentralized control|decentralised control|resilient control|fault.tolerant control|link failure|communication failure|communication constraints|communication topology)/;
+ return (ctl.test(t)&&(s.test(t)||exact.test(t)))||(ctl.test(t)&&/optimal|linear.quadratic|feedback|stabili[sz]/.test(t)&&(s.test(a)||exact.test(a))&&p.topics.some(x=>["sparse","gain","budget","network","resilience"].includes(x)))||(opt.test(t)&&(nc.test(t)||nc.test(a)))||(nc.test(t)&&opt.test(t+" "+a));
+}
+async function historicalBackfill(db,from,until,source){
+ const jobs=historicalQueries.filter(([s])=>source===s);
+ const details=[];let added=0,matched=0;
+ // Only known queries from this source are allowed. Parallelism is bounded.
+ for(let i=0;i<jobs.length;i+=3){
+  const batch=await Promise.allSettled(jobs.slice(i,i+3).map(async([src,q])=>{
+   let u,rows,total,papers;
+   if(src==="journal"){
+    u=new URL("https://api.crossref.org/works");
+    u.searchParams.set("query.bibliographic",q);
+    u.searchParams.set("filter","from-pub-date:"+from+",until-pub-date:"+until+",type:journal-article");
+    u.searchParams.set("rows","35");u.searchParams.set("sort","relevance");
+    u.searchParams.set("select","DOI,title,author,abstract,container-title,published,published-online,published-print");
+    const data=await fetchJSON(u,"application/json");
+    if(!Array.isArray(data.message?.items))throw Error("invalid Crossref response");
+    rows=data.message.items.length;total=data.message["total-results"];papers=data.message.items.map(normalizeCrossref).filter(Boolean);
+   }else{
+    u=new URL("https://api.datacite.org/dois");
+    u.searchParams.set("query","prefix:10.48550 AND created:["+from+" TO "+until+"] AND titles.title:"+q);
+    u.searchParams.set("page[size]","70");u.searchParams.set("sort","-created");
+    const data=await fetchJSON(u,"application/vnd.api+json");
+    if(!Array.isArray(data.data))throw Error("invalid DataCite response");
+    rows=data.data.length;total=data.meta?.total;papers=data.data.map(normalizeDataCite).filter(Boolean);
+   }
+   papers=papers.filter(p=>!curatedIds.has(p.id.toLowerCase())&&historicalMatch(p,from,until));
+   return {query:q,returned:rows,total:total??null,papers};
+  }));
+  for(let j=0;j<batch.length;j++){
+   const r=batch[j];
+   if(r.status==="rejected"){details.push({query:jobs[i+j][1],status:"failed",error:String(r.reason?.message||r.reason).slice(0,200)});continue}
+   const v=r.value,n=await insert(db,v.papers);added+=n;matched+=v.papers.length;
+   details.push({query:v.query,status:"success",returned:v.returned,total:v.total,matched:v.papers.length,added:n});
+  }
+ }
+ const ok=details.filter(d=>d.status==="success").length;
+ return {source,from,until,added,matched,status:ok===jobs.length?"success":ok?"partial":"failed",queries_ok:ok,queries_total:jobs.length,details,total:(await getStatus(db)).total};
+}
 export default {async fetch(request,env){const u=new URL(request.url),path=u.pathname,method=request.method;if(path.startsWith("/api/")){
 // Site's owner-private platform dispatch authorizes both signed-in visitor and service caller.
 // Reject browser-origin cross-site writes in addition to the Site-level access gate.
@@ -39,8 +106,14 @@ if(method==="POST"&&request.headers.has("origin")&&request.headers.get("origin")
 const db=env.DB;if(!db)return json({error:"Database unavailable"},503);
 try{
 if(path==="/api/status"&&method==="GET")return json(await getStatus(db));
-if(path==="/api/papers"&&method==="GET"){const after=u.searchParams.get("after")||"";const {results}=await db.prepare("SELECT id,body FROM papers WHERE id > ? ORDER BY id LIMIT 301").bind(after).all();const page=results.slice(0,300);return json({papers:page.map(x=>JSON.parse(x.body)),next:results.length>300?page.at(-1).id:null})}
+if(path==="/api/papers"&&(method==="GET"||method==="POST")){const after=method==="POST"?(await request.json()).after||"":u.searchParams.get("after")||"";if(typeof after!=="string"||after.length>500)return json({error:"Invalid cursor"},400);const {results}=await db.prepare("SELECT id,body FROM papers WHERE id > ? ORDER BY id LIMIT 301").bind(after).all();const page=results.slice(0,300);return json({papers:page.map(x=>JSON.parse(x.body)),next:results.length>300?page.at(-1).id:null})}
 if(path==="/api/import"&&method==="POST"){const len=Number(request.headers.get("content-length")||0);if(len>5000000)return json({error:"File too large"},413);const body=await request.json();if(!Array.isArray(body.papers)||body.papers.length>300)return json({error:"Expected up to 300 records"},400);const count=await insert(db,body.papers.filter(x=>x&&typeof x.id==="string"&&!curatedIds.has(x.id.toLowerCase())));return json({added:count,total:(await getStatus(db)).total})}
+if(path==="/api/backfill"&&method==="POST"){
+ const {from,until,source}=await request.json();
+ const a=typeof from==="string"&&dateRE.test(from)?new Date(from+"T00:00:00Z"):null,b=typeof until==="string"&&dateRE.test(until)?new Date(until+"T00:00:00Z"):null;
+ if(!a||!b||!Number.isFinite(+a)||!Number.isFinite(+b)||iso(a)!==from||iso(b)!==until||b<a||(+b-+a)>92*86400000||until>today()||!["journal","arxiv"].includes(source))return json({error:"Expected valid from/until dates spanning at most 92 days and journal/arxiv source"},400);
+ const result=await historicalBackfill(db,from,until,source);return json(result,result.status==="failed"?502:200);
+}
 if(path==="/api/refresh"&&method==="POST"){const result=await refresh(db);return json(result,result.status==="failed"?502:200)}
 return json({error:"Not found"},404)
 }catch(e){console.error("API error",String(e.message||e));return json({error:"Database operation failed"},500)}}
