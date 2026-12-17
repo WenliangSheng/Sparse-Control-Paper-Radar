@@ -2,9 +2,9 @@
   "schema_version": 2,
   "count": 509,
   "screening_counts": {
-    "reviewed": 34,
-    "candidate": 129,
-    "low": 346
+    "reviewed": 117,
+    "candidate": 0,
+    "low": 392
   },
   "dates": [
     {
@@ -16,7 +16,7 @@
     {
       "date": "2026-12-16",
       "count": 507,
-      "reviewed": 32,
+      "reviewed": 115,
       "path": "2026/12/2026-12-16.json"
     }
   ],
