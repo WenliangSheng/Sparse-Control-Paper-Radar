@@ -1,0 +1,54 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-17",
+  "count": 2,
+  "papers": [
+    {
+      "title": "A proximal gradient algorithm for entropy-regularized stochastic control: a convergence rate analysis",
+      "authors": "Winston Yu, Qiang Du, Wenpin Tang",
+      "published": "2026-12-09",
+      "venue": "arXiv · 公开学术检索",
+      "id": "2612.14350",
+      "url": "https://arxiv.org/abs/2612.14350",
+      "source": "arXiv",
+      "added": "2026-12-17",
+      "topics": [
+        "optimization"
+      ],
+      "methods": [
+        "Proximal"
+      ],
+      "kind": "auto",
+      "screening": "reviewed",
+      "screen_score": 80,
+      "level": "related",
+      "guide": "研究熵正则化随机控制的近端梯度算法，允许控制非线性进入扩散系数。在扩散依赖、折扣因子和有限时域终端奖励等条件下证明策略迭代的超多项式收敛；再在有限时域及初始分布密度满足正则性时得到指数收敛。",
+      "why": "可以参考控制策略优化的收敛速率分析，但随机控制及熵正则化与稀疏线性反馈设计不同。",
+      "review_basis": "abstract"
+    },
+    {
+      "title": "ADMM and Linearized ADMM for Weakly Convex Minimization",
+      "authors": "Shenghan Mei, Chengyu Ke, Yifei Lou, Miju Ahn",
+      "published": "2026-09-10",
+      "venue": "arXiv · 公开学术检索",
+      "id": "2609.12167",
+      "url": "https://arxiv.org/abs/2609.12167",
+      "source": "arXiv",
+      "added": "2026-12-17",
+      "topics": [
+        "optimization"
+      ],
+      "methods": [
+        "ADMM",
+        "Proximal"
+      ],
+      "kind": "auto",
+      "screening": "reviewed",
+      "screen_score": 80,
+      "level": "related",
+      "guide": "研究由光滑凸项和可能非光滑的弱凸项构成的优化问题。采用 ADMM 分裂两个部分，并进一步线性化光滑子问题，给出低成本单步更新的 LADMM。摘要指出，在相应条件下两种方法的子序列收敛至方向驻点，并用低维测试及带对数正则的高维逻辑回归验证。",
+      "why": "与弱凸稀疏正则、分裂算法和驻点关系直接相关；其中光滑项要求凸，不能直接套用到一般非凸控制代价。",
+      "review_basis": "abstract"
+    }
+  ]
+}
