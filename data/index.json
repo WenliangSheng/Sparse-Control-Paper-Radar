@@ -1,12 +1,18 @@
 {
   "schema_version": 2,
-  "count": 509,
+  "count": 513,
   "screening_counts": {
-    "reviewed": 117,
+    "reviewed": 119,
     "candidate": 0,
-    "low": 392
+    "low": 394
   },
   "dates": [
+    {
+      "date": "2026-12-18",
+      "count": 4,
+      "reviewed": 2,
+      "path": "2026/12/2026-12-18.json"
+    },
     {
       "date": "2026-12-17",
       "count": 2,
@@ -21,11 +27,11 @@
     }
   ],
   "refresh_status": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "label": "部分成功",
-    "added": 0,
+    "added": 4,
     "journal_ok": 4,
     "arxiv_ok": 0,
-    "supplemental_added": 2
+    "supplemental_added": 0
   }
 }

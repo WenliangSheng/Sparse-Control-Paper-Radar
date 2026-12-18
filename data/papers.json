@@ -1,12 +1,100 @@
 {
   "schema_version": 2,
-  "count": 509,
+  "count": 513,
   "screening_counts": {
-    "reviewed": 117,
+    "reviewed": 119,
     "candidate": 0,
-    "low": 392
+    "low": 394
   },
   "papers": [
+    {
+      "title": "ADMM-Optimized Neural Calibration and On-Chip Compensation Circuit Co-Design Model for Programmable Hall Sensor ASICs",
+      "authors": "Yizhou Wang, Xiaoyu Li",
+      "published": "2026-11-26",
+      "venue": "Mathematics",
+      "id": "10.3390/math14234352",
+      "url": "https://doi.org/10.3390/math14234352",
+      "source": "期刊",
+      "added": "2026-12-18",
+      "topics": [
+        "optimization"
+      ],
+      "methods": [
+        "ADMM",
+        "Proximal"
+      ],
+      "kind": "auto",
+      "screening": "low",
+      "screen_score": 0,
+      "level": "discovered",
+      "guide": "低相关记录（已退出默认视图）",
+      "why": ""
+    },
+    {
+      "title": "Determining Admissible Static Output-Feedback Gains Using Maximal Output Admissible Sets",
+      "authors": "Issam Khaloufi, Kawtar Larrache, Abdelghani Mahboub, Hanane Ferjouchia",
+      "published": "2026-12-09",
+      "venue": "Automation",
+      "id": "10.3390/automation7060218",
+      "url": "https://doi.org/10.3390/automation7060218",
+      "source": "期刊",
+      "added": "2026-12-18",
+      "topics": [
+        "gain"
+      ],
+      "methods": [],
+      "kind": "auto",
+      "screening": "reviewed",
+      "screen_score": 100,
+      "level": "core",
+      "guide": "研究静态输出反馈增益使闭环输出始终满足约束的可行区域。通过最大输出容许集建立精确集合包含模型，并利用共同压缩范数或共同二次Lyapunov函数给出有限判定时域的充分条件，将无限时域约束转为有限多项式不等式。进一步讨论多面体初值不确定性、严格可行增益的局部扰动容许性及共同二次证书的局限。",
+      "why": "直接涉及输出反馈增益可行域及其非凸几何性质，可为受约束反馈综合和可行性认证提供参考；这里约束的是输出轨迹，并非直接优化增益稀疏度。",
+      "review_basis": "abstract"
+    },
+    {
+      "title": "Escaping strict saddle points in nonsmooth nonconvex optimization with proximal alternating linearized minimization",
+      "authors": "作者未收录",
+      "published": "2026-11-20",
+      "venue": "Journal of Nonlinear and Variational Analysis",
+      "id": "10.23952/jnva.11.2027.2.03",
+      "url": "https://doi.org/10.23952/jnva.11.2027.2.03",
+      "source": "期刊",
+      "added": "2026-12-18",
+      "topics": [
+        "optimization"
+      ],
+      "methods": [
+        "Proximal",
+        "PALM"
+      ],
+      "kind": "auto",
+      "screening": "reviewed",
+      "screen_score": 80,
+      "level": "related",
+      "guide": "研究非光滑非凸优化中PALM算法逃离严格鞍点的理论。在光滑性有界、弱凸性及可分活跃流形等假设下，证明当近端正则系数充分大时，PALM几乎必然避开严格鞍点，并推导依赖问题局部参数的系数下界。数值实验用于说明理论结论，研究重点从一阶驻点收敛拓展到驻点类型的辨别。",
+      "why": "可用于理解交替近端算法的解质量及严格鞍点规避机制；弱凸性和活跃流形假设须针对具体反馈约束重新验证，不能直接推出全局最优。",
+      "review_basis": "abstract"
+    },
+    {
+      "title": "Static output feedback and observer-based control design of spatial 2-D linear stochastic parabolic PDE systems",
+      "authors": "Qian Wang, Zhiyi Lu, Zi-Peng Wang, Xiao-Wei Zhang",
+      "published": "2026-12",
+      "venue": "Applied Mathematics and Computation",
+      "id": "10.1016/j.amc.2026.130212",
+      "url": "https://doi.org/10.1016/j.amc.2026.130212",
+      "source": "期刊",
+      "added": "2026-12-18",
+      "topics": [
+        "budget"
+      ],
+      "methods": [],
+      "kind": "auto",
+      "screening": "low",
+      "screen_score": 0,
+      "level": "discovered",
+      "guide": "低相关记录（已退出默认视图）",
+      "why": ""
+    },
     {
       "title": "A proximal gradient algorithm for entropy-regularized stochastic control: a convergence rate analysis",
       "authors": "Winston Yu, Qiang Du, Wenpin Tang",
@@ -10766,11 +10854,11 @@
     }
   ],
   "refresh_status": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "label": "部分成功",
-    "added": 0,
+    "added": 4,
     "journal_ok": 4,
     "arxiv_ok": 0,
-    "supplemental_added": 2
+    "supplemental_added": 0
   }
 }
